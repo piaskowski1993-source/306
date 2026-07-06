@@ -1,0 +1,14 @@
+/home/piotr/Desktop/KodeHode/306/bin/Debug/net8.0/306
+/home/piotr/Desktop/KodeHode/306/bin/Debug/net8.0/306.deps.json
+/home/piotr/Desktop/KodeHode/306/bin/Debug/net8.0/306.runtimeconfig.json
+/home/piotr/Desktop/KodeHode/306/bin/Debug/net8.0/306.dll
+/home/piotr/Desktop/KodeHode/306/bin/Debug/net8.0/306.pdb
+/home/piotr/Desktop/KodeHode/306/obj/Debug/net8.0/306.GeneratedMSBuildEditorConfig.editorconfig
+/home/piotr/Desktop/KodeHode/306/obj/Debug/net8.0/306.AssemblyInfoInputs.cache
+/home/piotr/Desktop/KodeHode/306/obj/Debug/net8.0/306.AssemblyInfo.cs
+/home/piotr/Desktop/KodeHode/306/obj/Debug/net8.0/306.csproj.CoreCompileInputs.cache
+/home/piotr/Desktop/KodeHode/306/obj/Debug/net8.0/306.dll
+/home/piotr/Desktop/KodeHode/306/obj/Debug/net8.0/refint/306.dll
+/home/piotr/Desktop/KodeHode/306/obj/Debug/net8.0/306.pdb
+/home/piotr/Desktop/KodeHode/306/obj/Debug/net8.0/306.genruntimeconfig.cache
+/home/piotr/Desktop/KodeHode/306/obj/Debug/net8.0/ref/306.dll
